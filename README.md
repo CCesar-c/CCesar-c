@@ -45,39 +45,6 @@
 
 ---
 
-## 🏆 Logros de GitHub
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CCesar-c&theme=radical&no-frame=true&margin-w=10" />
-</p>
-
----
-
-## 📈 Actividad
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CCesar-c&theme=tokyo-night&area=true" />
-</p>
-
----
-
-## 🎯 Métricas avanzadas
-
-<p align="center">
-  <img src="https://metrics.lecoq.io/CCesar-c?template=classic&config.timezone=America/Sao_Paulo" />
-</p>
-
----
-
-## 🎵 Un poco de estilo
-
-<p align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="200" />
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
-</p>
-
----
-
 ## 💬 Conecta conmigo
 
 <p align="center">
