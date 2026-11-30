@@ -1,4 +1,4 @@
-<img width="1599" height="888" alt="image" src="https://github.com/user-attachments/assets/6c886992-19de-4d3e-939f-658517ce1666" /><h1 align="center">👋 Hola, soy Cesar</h1>
+<h1 align="center">👋 Hola, soy Cesar</h1>
 
 <p align="center">
   💻 Desarrollador Full Stack | 🚀 Apasionado por la tecnología
