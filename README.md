@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hola, soy Cesar</h1>
+<img width="1599" height="888" alt="image" src="https://github.com/user-attachments/assets/6c886992-19de-4d3e-939f-658517ce1666" /><h1 align="center">👋 Hola, soy Cesar</h1>
 
 <p align="center">
   💻 Desarrollador Full Stack | 🚀 Apasionado por la tecnología
@@ -28,18 +28,23 @@
 
 ---
 
-## 📊 Estadísticas completas
+📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://vercel.app" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=CCesar-c&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CCesar-c&layout=compact&theme=tokyonight" />
 </p>
 
-<p align="center">
-  <img src="https://vercel.app" />
-</p>
+🔥 Racha de contribuciones
 
 <p align="center">
-  <img src="https://demolab.com" />
+<img src="https://streak-stats.demolab.com?user=CCesar-c&theme=tokyonight&hide_border=true" />
+</p>
+
+📈 Gráfico de contribuciones
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CCesar-c&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
