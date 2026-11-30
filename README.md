@@ -1,4 +1,3 @@
-
 <h1 align="center">👋 Hola, soy Cesar</h1>
 
 <p align="center">
@@ -32,15 +31,15 @@
 ## 📊 Estadísticas completas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CCesar-c&show_icons=true&theme=radical&count_private=true&include_all_commits=true" />
+  <img src="https://vercel.app" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CCesar-c&layout=compact&theme=radical" />
+  <img src="https://vercel.app" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CCesar-c&theme=radical&hide_border=true" />
+  <img src="https://demolab.com" />
 </p>
 
 ---
@@ -48,7 +47,7 @@
 ## 💬 Conecta conmigo
 
 <p align="center">
-  <a href="https://linkedin.com/in/cesarinfluencer14@gmail.com">
+  <a href="https://linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:cesarinfluencer14@gmail.com">
