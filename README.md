@@ -28,21 +28,6 @@
 
 ---
 
-📊 Estadísticas de GitHub
-
-<p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=CCesar-c&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CCesar-c&layout=compact&theme=tokyonight" />
-</p>
-
-🔥 Racha de contribuciones
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=CCesar-c&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 💬 Conecta conmigo
 
 <p align="center">
