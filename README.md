@@ -41,12 +41,6 @@
 <img src="https://streak-stats.demolab.com?user=CCesar-c&theme=tokyonight&hide_border=true" />
 </p>
 
-📈 Gráfico de contribuciones
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CCesar-c&theme=tokyo-night&hide_border=true" />
-</p>
-
 ---
 
 ## 💬 Conecta conmigo
